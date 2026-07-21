@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thư viện ảnh tương tác Khánh Hòa</title>
+  <meta name="description" content="Thư viện ảnh tương tác dùng JavaScript để cập nhật ảnh xem trước.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#noi-dung-chinh">Chuyển đến nội dung chính</a>
+
+  <header>
+    <h1>Thư viện ảnh Khánh Hòa</h1>
+    <p>Di chuột hoặc dùng phím Tab để xem từng hình ảnh trong khung lớn.</p>
+  </header>
+
+  <main id="noi-dung-chinh">
+    <div id="image" role="img" aria-live="polite"
+         aria-label="Khu vực xem trước hình ảnh"
+         style="background-image: url('');">
+      Di chuột qua một hình ảnh bên dưới để hiển thị ở đây.
+    </div>
+
+    <section class="gallery" aria-label="Danh sách hình ảnh">
+      <img class="preview" src="images/nha-trang.svg"
+           alt="Bờ biển Nha Trang với hàng dừa và các tòa nhà ven biển"
+           tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="images/bai-dai.svg"
+           alt="Bãi Dài với bờ cát rộng, nước biển xanh và núi phía xa"
+           tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="images/binh-ba.svg"
+           alt="Đảo Bình Ba với thuyền nhỏ và các ngôi nhà ven đảo"
+           tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="images/binh-minh.svg"
+           alt="Bình minh màu vàng trên mặt biển yên tĩnh"
+           tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="images/duong-bien.svg"
+           alt="Con đường ven biển uốn quanh núi xanh"
+           tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="images/hoang-hon.svg"
+           alt="Hoàng hôn màu cam phía sau núi và mặt biển"
+           tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+    </section>
+  </main>
+
+  <footer>
+    <p>JavaScript Interactive Photo Gallery — Nguyễn Xuân Tùng</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
